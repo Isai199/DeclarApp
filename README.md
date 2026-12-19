@@ -22,6 +22,16 @@ All information is saved and displayed on a separate screen, allowing users to k
 - **Tax Calculation Screen:** Allows users to enter weekly earnings and upload XML files.
 - **Monthly Records Screen:** Displays cash earnings, ISR withheld, intermediary earnings, and the amount payable to the SAT (Mexican Tax Administration Service).
 
+### Principal color
+<p align="center">
+    <img src="screenshots/da-main-sc.png" width="200">
+    <img src="screenshots/da-earnings-sc.png" width="200">
+  <img src="screenshots/da-file-picker-sc.png" width="200">
+  <img src="screenshots/da-calculate-sc.png" width="200">
+  <img src="screenshots/da-list-sc.png" width="200">
+  <img src="screenshots/da-month-data-sc.png" width="200">
+</p>
+
 ### Main Screen
 <p align="center">
     <img src="screenshots/da-main.png" width="200">
